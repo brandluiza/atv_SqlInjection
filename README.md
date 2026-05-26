@@ -1,6 +1,6 @@
 # atv_vulnerabilidades
 
-## Desenvolvedores: Karla Luiza e Nikolas Santiago
+## Desenvolvedores: Karla Luiza
 
 ### buscar_usuario_seguro.php:
 Substituição da concatenação direta por Prepared Statement: WHERE id = ?.
